@@ -1,0 +1,5 @@
+logs/
+agent_notes/
+.empty_plugins/
+__pycache__/
+*.egg-info/

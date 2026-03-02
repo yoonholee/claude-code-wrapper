@@ -1,0 +1,20 @@
+[project]
+name = "claude-code-wrapper"
+version = "0.1.0"
+description = "Minimal wrapper around claude -p with logging"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/yoonholee/claude-code-wrapper"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
